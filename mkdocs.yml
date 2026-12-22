@@ -1,0 +1,9 @@
+site_name: true-solar-time-bazi-audit
+site_description: Zero-dependency Node.js audit suite for True Solar Time (Spencer 1971 EoT), historical IANA Daylight Saving Time (1986-1991 China DST), and classical BaZi Four Pillars boundary verification.
+site_url: https://true-solar-time-bazi-audit.readthedocs.io/
+repo_url: https://github.com/naive-one/true-solar-time-bazi-audit
+repo_name: naive-one/true-solar-time-bazi-audit
+nav:
+  - Overview: index.md
+  - Equation of Time & Historical DST: solar-time-dst.md
+  - 2027 Ding Wei Fan Tai Sui Reference: 2027-fan-tai-sui.md
