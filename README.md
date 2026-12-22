@@ -40,3 +40,5 @@ node audit.mjs
 MIT
 
 - [Documentation on Read the Docs](https://true-solar-time-bazi-audit.readthedocs.io/en/latest/)
+- [True Solar Time, 1986-1991 DST & 2027 Fan Tai Sui Quick Reference (Telegraph)](https://telegra.ph/True-Solar-Time-China-1986-1991-DST--2027-Ding-Wei-Fan-Tai-Sui-Reference-12-22)
+- [Historical DST & Longitude Offsets in BaZi Hour Pillars (Blog)](https://exactfate.blogspot.com/2026/12/why-china-1986-1991-historical-dst-and.html)
