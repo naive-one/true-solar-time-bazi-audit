@@ -62,3 +62,4 @@ Run this repository directly as a zero-dependency stdio MCP server for Claude De
 
 - **Interactive BaZi Calculator**: https://exactfate.com/
 - **Zi Wei Dou Shu (Purple Star Astrology) Calculator**: https://exactfate.com/zi-wei-dou-shu-calculator
+- **Hashnode Engineering Note**: https://exactfate.hashnode.dev/why-historical-dst-and-true-solar-time-shift-both-bazi-hour-pillars-and-zi-wei-dou-shu-12-palace-charts
