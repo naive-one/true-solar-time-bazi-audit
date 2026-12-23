@@ -43,3 +43,4 @@ MIT
 - [True Solar Time, 1986-1991 DST & 2027 Fan Tai Sui Quick Reference (Telegraph)](https://telegra.ph/True-Solar-Time-China-1986-1991-DST--2027-Ding-Wei-Fan-Tai-Sui-Reference-12-22)
 - [Historical DST & Longitude Offsets in BaZi Hour Pillars (Blog)](https://exactfate.blogspot.com/2026/12/why-china-1986-1991-historical-dst-and.html)
 - **GitBook True Solar Time Reference (DR 92)**: https://exactfate.gitbook.io/exactfate-docs/
+- **HackMD Technical Note (Solar Time & Zi Wei Dou Shu)**: https://hackmd.io/@UpYjLkomQzS3xExGvHc8CQ/SJQc6NKbme
