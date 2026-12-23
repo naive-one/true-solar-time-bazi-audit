@@ -44,3 +44,21 @@ MIT
 - [Historical DST & Longitude Offsets in BaZi Hour Pillars (Blog)](https://exactfate.blogspot.com/2026/12/why-china-1986-1991-historical-dst-and.html)
 - **GitBook True Solar Time Reference (DR 92)**: https://exactfate.gitbook.io/exactfate-docs/
 - **HackMD Technical Note (Solar Time & Zi Wei Dou Shu)**: https://hackmd.io/@UpYjLkomQzS3xExGvHc8CQ/SJQc6NKbme
+
+## Model Context Protocol (MCP) Server
+
+Run this repository directly as a zero-dependency stdio MCP server for Claude Desktop, Cursor, or any MCP client:
+
+```json
+{
+  "mcpServers": {
+    "true-solar-time-audit": {
+      "command": "node",
+      "args": ["mcp-server.mjs"]
+    }
+  }
+}
+```
+
+- **Interactive BaZi Calculator**: https://exactfate.com/
+- **Zi Wei Dou Shu (Purple Star Astrology) Calculator**: https://exactfate.com/zi-wei-dou-shu-calculator

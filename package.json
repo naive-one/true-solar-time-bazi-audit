@@ -1,0 +1,33 @@
+{
+  "name": "true-solar-time-bazi-audit",
+  "version": "1.1.0",
+  "description": "Zero-dependency Node.js CLI and MCP server for deterministic True Solar Time, Spencer (1971) Equation of Time, and historical IANA DST auditing (BaZi Four Pillars & Zi Wei Dou Shu).",
+  "type": "module",
+  "main": "./audit.mjs",
+  "bin": {
+    "true-solar-time-audit": "./audit.mjs",
+    "true-solar-time-mcp": "./mcp-server.mjs"
+  },
+  "scripts": {
+    "test": "node audit.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "true-solar-time",
+    "bazi",
+    "zi-wei-dou-shu",
+    "equation-of-time",
+    "historical-dst",
+    "astronomy"
+  ],
+  "license": "MIT",
+  "homepage": "https://exactfate.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naive-one/true-solar-time-bazi-audit.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
