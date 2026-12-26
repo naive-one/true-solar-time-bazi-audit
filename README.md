@@ -1,5 +1,7 @@
 # true-solar-time-bazi-audit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-naive-one-true-solar-time-bazi-audit-e6896626/badge.svg)](https://www.tensorblock.co/mcp/servers/github-naive-one-true-solar-time-bazi-audit-e6896626)
+
 Zero-dependency Node.js CLI & reference test suite for verifying **True Solar Time (真太阳时)** and **Historical IANA Daylight Saving Time (DST)** boundary shifts in classical Chinese BaZi (Four Pillars of Destiny) charting.
 
 > Prefer a visual browser workbench with full Four Pillars, 10-year Luck Pillars, and 2027 Ding Wei Fan Tai Sui checks? Try **[ExactFate Free BaZi Calculator](https://exactfate.com/)** or the standalone **[True Solar Time & Historical DST Calculator](https://exactfate.com/true-solar-time-calculator)**.
