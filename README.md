@@ -60,6 +60,9 @@ Run this repository directly as a zero-dependency stdio MCP server for Claude De
 }
 ```
 
+- **GitHub Pages Quick Reference**: https://naive-one.github.io/true-solar-time-bazi-audit/
 - **Interactive BaZi Calculator**: https://exactfate.com/
 - **Zi Wei Dou Shu (Purple Star Astrology) Calculator**: https://exactfate.com/zi-wei-dou-shu-calculator
+- **Chinese Date Selection (Tong Shu Calendar)**: https://exactfate.com/chinese-date-selection
+- **2027 Chinese Zodiac (Fire Goat) Guide**: https://exactfate.com/2027-chinese-zodiac
 - **Hashnode Engineering Note**: https://exactfate.hashnode.dev/why-historical-dst-and-true-solar-time-shift-both-bazi-hour-pillars-and-zi-wei-dou-shu-12-palace-charts
