@@ -70,3 +70,4 @@ Run this repository directly as a zero-dependency stdio MCP server for Claude De
 - **Chinese Wedding Date Calculator (2026–2027 Couples)**: https://exactfate.com/chinese-wedding-date-calculator
 - **2027 Chinese Zodiac (Fire Goat) Guide**: https://exactfate.com/2027-chinese-zodiac
 - **Hashnode Engineering Note**: https://exactfate.hashnode.dev/why-historical-dst-and-true-solar-time-shift-both-bazi-hour-pillars-and-zi-wei-dou-shu-12-palace-charts
+- **2026–2027 Tong Shu & Wedding Date Selection Reference (Telegraph)**: https://telegra.ph/20262027-Chinese-Date-Selection--Wedding-Ze-Ri-Reference-Lichun-Year-Breakers--Dual-Partner-Screening-12-26
