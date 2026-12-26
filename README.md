@@ -35,6 +35,9 @@ node audit.mjs
 - [ExactFate — 2027 Ding Wei Fan Tai Sui Calculator (All 4 Pillars)](https://exactfate.com/2027-fan-tai-sui)
 - [ExactFate — True Solar Time & Historical DST Calculator](https://exactfate.com/true-solar-time-calculator)
 
+- **MCPServers.org Listing**: https://mcpservers.org/servers/naive-one/true-solar-time-bazi-audit
+- **Website Launches Directory**: https://websitelaunches.com/site/exactfate.com
+
 ## License
 
 MIT
