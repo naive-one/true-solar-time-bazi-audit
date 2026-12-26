@@ -67,6 +67,7 @@ Run this repository directly as a zero-dependency stdio MCP server for Claude De
 - **Interactive BaZi Calculator**: https://exactfate.com/
 - **Zi Wei Dou Shu (Purple Star Astrology) Calculator**: https://exactfate.com/zi-wei-dou-shu-calculator
 - **Chinese Date Selection (Tong Shu Calendar)**: https://exactfate.com/chinese-date-selection
+- **Chinese Wedding Date Calculator (2026–2027 Couples)**: https://exactfate.com/chinese-wedding-date-calculator
 - **BaZi Compatibility Calculator (Dual-Chart Synastry)**: https://exactfate.com/bazi-compatibility-calculator
 - **2027 Chinese Zodiac (Fire Goat) Guide**: https://exactfate.com/2027-chinese-zodiac
 - **Hashnode Engineering Note**: https://exactfate.hashnode.dev/why-historical-dst-and-true-solar-time-shift-both-bazi-hour-pillars-and-zi-wei-dou-shu-12-palace-charts
